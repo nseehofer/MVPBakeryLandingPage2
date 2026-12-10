@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto | FIPPBA</title>
+  <meta name="description" content="Contactate con FIPPBA: sede en Avellaneda, teléfonos de la Secretaría, horario de atención y formulario de consultas." />
+  <meta name="theme-color" content="#f6eddc" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contacto | FIPPBA" />
+  <meta property="og:description" content="Escribinos por consultas, asociación o servicios. La Secretaría atiende de lunes a viernes de 8.30 a 14 h." />
+  <meta property="og:image" content="fippbalogo.png" />
+  <meta property="og:locale" content="es_AR" />
+  <link rel="icon" type="image/png" href="fippbalogo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="contacto">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" id="top">
+    <div class="masthead">
+      <div class="container masthead__inner">
+        <p class="masthead__place">Beguerestain 2037 · Avellaneda, Bs. As.</p>
+        <p class="masthead__edition">Desde 1952 · Provincia de Buenos Aires</p>
+        <div class="masthead__social">
+          <a href="https://www.facebook.com/seretaria.fippba.5" target="_blank" rel="noopener" aria-label="Facebook de FIPPBA">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 8.5V7c0-.8.2-1.2 1.4-1.2H17V3.1c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v1.5H8.5V12h2.3v9H14v-9h2.7l.4-3.5H14Z"/></svg>
+          </a>
+          <a href="https://twitter.com/fippbadigital" target="_blank" rel="noopener" aria-label="Twitter / X de FIPPBA">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4h4.3l4 5.5L17.1 4H20l-6 7 6.4 9H16l-4.3-6L6.6 20H4l6.4-7.4L4 4Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-bar">
+      <div class="container nav-bar__inner">
+        <a class="brand" href="index.html" aria-label="FIPPBA, ir al inicio">
+          <img src="fippbalogo.png" alt="Logo de FIPPBA" width="56" height="56" />
+          <span class="brand__text">
+            <strong>FIPPBA</strong>
+            <small>Federación Industrial Panaderil</small>
+          </span>
+        </a>
+
+        <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+          <ul>
+            <li><a class="nav-link" href="index.html">Inicio</a></li>
+            <li><a class="nav-link" href="nosotros.html">Quiénes somos</a></li>
+            <li><a class="nav-link" href="servicios.html">Servicios</a></li>
+            <li><a class="nav-link" href="contacto.html" aria-current="page">Contacto</a></li>
+          </ul>
+          <a href="contacto.html" class="btn btn--primary nav-cta">
+            Contactanos
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </nav>
+
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="container">
+        <div class="page-head__top">
+          <span>FIPPBA / Contacto</span>
+          <span>Página 04</span>
+        </div>
+        <div class="page-head__grid">
+          <h1 id="page-title">Con<em>tacto</em>.</h1>
+          <p class="page-head__lead">Escribinos por consultas, asociación o servicios. La Secretaría atiende de lunes a viernes de 8.30 a 14 h.</p>
+        </div>
+        <div class="page-head__foot">
+          <span>Beguerestain 2037 · Avellaneda</span>
+          <span>Estamos para escucharte</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div class="contact-form-wrap">
+          <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span>Formulario</p>
+          <h2 id="contact-title">Escribinos.</h2>
+          <p class="contact-form__note">Los campos marcados con <span aria-hidden="true">*</span> son obligatorios.</p>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="nombre">Nombre <span aria-hidden="true">*</span></label>
+                <input type="text" id="nombre" name="nombre" autocomplete="name" placeholder="Tu nombre y apellido" required aria-describedby="error-nombre" />
+                <small class="field__error" id="error-nombre" data-error-for="nombre"></small>
+              </div>
+              <div class="field">
+                <label for="email">Correo electrónico <span aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="nombre@correo.com" required aria-describedby="error-email" />
+                <small class="field__error" id="error-email" data-error-for="email"></small>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" autocomplete="tel" placeholder="Código de área + número" aria-describedby="error-telefono" />
+                <small class="field__error" id="error-telefono" data-error-for="telefono"></small>
+              </div>
+              <div class="field">
+                <label for="asunto">Asunto</label>
+                <select id="asunto" name="asunto">
+                  <option value="">Seleccioná una opción</option>
+                  <option>Consulta general</option>
+                  <option>Asociación a la Federación</option>
+                  <option>Servicios y asesoramiento</option>
+                  <option>Capacitación</option>
+                  <option>Prensa y comunicación</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field field--full">
+              <label for="mensaje">Mensaje <span aria-hidden="true">*</span></label>
+              <textarea id="mensaje" name="mensaje" rows="5" placeholder="Contanos en qué podemos ayudarte" required aria-describedby="error-mensaje"></textarea>
+              <small class="field__error" id="error-mensaje" data-error-for="mensaje"></small>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn--primary btn--submit">
+                Enviar mensaje
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z"/></svg>
+              </button>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite" tabindex="-1"></p>
+            </div>
+            <p class="form-privacy">Tus datos se usan únicamente para responder tu consulta.</p>
+          </form>
+        </div>
+
+        <aside class="contact-aside" aria-labelledby="contact-data-title">
+          <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span>Datos de contacto</p>
+          <h2 id="contact-data-title">La Secretaría, a disposición.</h2>
+
+          <ol class="contact-list">
+            <li>
+              <span class="contact-list__num" aria-hidden="true">01</span>
+              <div>
+                <h3>Nuestra sede</h3>
+                <p>Beguerestain 2037<br />CP. B1868DJA · Avellaneda, Pcia. de Buenos Aires</p>
+              </div>
+            </li>
+            <li>
+              <span class="contact-list__num" aria-hidden="true">02</span>
+              <div>
+                <h3>Teléfonos</h3>
+                <p>Raúl Santoandré · <a href="tel:+5491121720298">+54 9 11 2172-0298</a><br />Cristian Malsenido · <a href="tel:+5491153171307">+54 9 11 5317-1307</a></p>
+              </div>
+            </li>
+            <li>
+              <span class="contact-list__num" aria-hidden="true">03</span>
+              <div>
+                <h3>Horario de Secretaría</h3>
+                <p>Lunes a viernes<br />de 8.30 a 14 horas.</p>
+              </div>
+            </li>
+            <li>
+              <span class="contact-list__num" aria-hidden="true">04</span>
+              <div>
+                <h3>Seguinos</h3>
+                <p class="contact-socials">
+                  <a href="https://www.facebook.com/seretaria.fippba.5" target="_blank" rel="noopener">Facebook</a>
+                  <span aria-hidden="true">·</span>
+                  <a href="https://twitter.com/fippbadigital" target="_blank" rel="noopener">Twitter / X</a>
+                </p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="contact-aside__foot">
+            <p>Federación Industrial Panaderil de la Provincia de Buenos Aires.</p>
+            <span>Desde 1952</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="map-section" aria-labelledby="map-title">
+      <div class="container">
+        <div class="section-marker">
+          <span class="section-marker__num">05</span>
+          <span class="section-marker__label">Cómo llegar</span>
+          <span class="section-marker__end">Avellaneda · Buenos Aires</span>
+        </div>
+        <div class="map-frame">
+          <iframe
+            title="Ubicación de la sede de FIPPBA en Beguerestain 2037, Avellaneda"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-58.3893%2C-34.6849%2C-58.3813%2C-34.6769&amp;layer=mapnik&amp;marker=-34.6808715%2C-58.3852738"
+            width="100%" height="420" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="map-caption">
+          <div>
+            <h2 id="map-title">Beguerestain 2037</h2>
+            <p>CP. B1868DJA · Avellaneda, Provincia de Buenos Aires.</p>
+          </div>
+          <a class="editorial-link" href="https://www.google.com/maps/search/?api=1&amp;query=Beguerestain+2037,+Avellaneda,+Buenos+Aires" target="_blank" rel="noopener">Abrir en Google Maps <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand brand--footer" aria-label="FIPPBA, ir al inicio">
+            <img src="fippbalogo.png" alt="Logo de FIPPBA" width="56" height="56" loading="lazy" />
+            <span class="brand__text">
+              <strong>FIPPBA</strong>
+              <small>Federación Industrial Panaderil</small>
+            </span>
+          </a>
+          <p>Representamos y acompañamos a la industria panadera de la Provincia de Buenos Aires desde 1952.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Navegación del pie de página">
+          <h2>Navegación</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Quiénes somos</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-contact">
+          <h2>Contacto</h2>
+          <p>Beguerestain 2037<br />CP. B1868DJA · Avellaneda<br />Pcia. de Buenos Aires</p>
+          <p><a href="tel:+5491121720298">+54 9 11 2172-0298</a><br /><a href="tel:+5491153171307">+54 9 11 5317-1307</a></p>
+          <p class="footer-contact__schedule">Lunes a viernes de 8.30 a 14 h</p>
+        </div>
+
+        <div class="footer-social">
+          <h2>Seguinos</h2>
+          <div class="footer-social__links">
+            <a href="https://www.facebook.com/seretaria.fippba.5" target="_blank" rel="noopener" aria-label="Facebook de FIPPBA">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 8.5V7c0-.8.2-1.2 1.4-1.2H17V3.1c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v1.5H8.5V12h2.3v9H14v-9h2.7l.4-3.5H14Z"/></svg>
+            </a>
+            <a href="https://twitter.com/fippbadigital" target="_blank" rel="noopener" aria-label="Twitter / X de FIPPBA">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4h4.3l4 5.5L17.1 4H20l-6 7 6.4 9H16l-4.3-6L6.6 20H4l6.4-7.4L4 4Z"/></svg>
+            </a>
+          </div>
+          <p class="footer-social__note">Información institucional del sector.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> FIPPBA · Todos los derechos reservados.</p>
+        <p>Federación Industrial Panaderil de la Provincia de Buenos Aires.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
